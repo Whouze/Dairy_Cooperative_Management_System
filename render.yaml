@@ -1,0 +1,49 @@
+services:
+  - type: web
+    name: koperasi-be-engine
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.12"
+      - key: SECRET_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: COOKIE_SECURE
+        value: "True"
+      - key: COOKIE_SAMESITE
+        value: "None"
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_KEY
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: EMAIL_HOST
+        sync: false
+      - key: EMAIL_PORT
+        sync: false
+      - key: EMAIL_SENDER
+        sync: false
+      - key: EMAIL_PASSWORD
+        sync: false
+      - key: SENTRY_DSN
+        sync: false
+      - key: DEFAULT_PENGURUS_ID
+        sync: false
+      - key: EXPORT_DIR
+        value: exports
+      - key: GDRIVE_FOLDER_ID
+        sync: false
+      - key: GDRIVE_FOTO_FOLDER_ID
+        sync: false
+      - key: SCOPE_UPLOAD
+        sync: false
+      - key: SERVICE_ACCOUNT_FILE
+        sync: false
+      - key: GDRIVE_TOKEN_FILE
+        sync: false
+      - key: GDRIVE_ALLOW_LOCAL_OAUTH_FLOW
+        value: "False"

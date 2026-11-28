@@ -1,0 +1,38 @@
+# Environment variables
+.env
+.env.*
+
+# Google credentials
+credential/
+client_secret*.json
+service-account*.json
+token.json
+gdrive_token*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Exports (generated files)
+exports/*.xlsx
+exports/*.pdf
+
+# Logs
+logs/*.log
+
+# OS
+.DS_Store
+Thumbs.db
